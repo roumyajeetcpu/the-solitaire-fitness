@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin Classes | Solitaire Fitness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" style="text-decoration: none;">
+                <div class="logo"><span>SOLITAIRE</span> FITNESS</div>
+            </a>
+            <nav class="nav">
+                <a href="index.html#membership" class="nav-link">Try Us</a>
+                <a href="join.html" class="nav-link">Join Us</a>
+                <a href="index.html#personal-training" class="nav-link">Personal Training</a>
+                <a href="index.html#crossfit" class="nav-link">CrossFit</a>
+                <a href="classes.html" class="nav-link active">Classes</a>
+                <a href="index.html#location" class="nav-link">Location</a>
+                <a href="about.html" class="nav-link">About Us</a>
+            </nav>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero page-hero"
+        style="background-image: url('assets/spin_class.png'); height: 60vh; background-position: center; position: relative;">
+        <!-- Gradient Overlay -->
+        <div style="position: absolute; inset: 0; background: linear-gradient(to right, rgba(0,0,0,0.8), transparent);">
+        </div>
+
+        <div class="container hero-content fade-in"
+            style="position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; text-align: left;">
+            <h1 style="font-size: 5rem; font-style: italic; margin-bottom: 0;">SPIN CLASS</h1>
+            <p style="font-size: 1.5rem; max-width: 600px;">High energy cycling sessions to boost your endurance.</p>
+        </div>
+    </section>
+
+    <!-- Main Content Layout -->
+    <section class="section section-light" style="padding-top: 60px;">
+        <div class="container class-detail-grid">
+
+            <!-- LEFT COLUMN: Content + Form + FAQs -->
+            <div class="main-content">
+
+                <!-- Title Block -->
+                <div style="margin-bottom: 40px;">
+                    <h2 class="section-title-italic"
+                        style="color: #000; font-size: 2.8rem; line-height: 1; margin-bottom: 15px;">
+                        SPIN CLASSES IN Santacruz East –<br>Solitaire Fitness MUMBAI
+                    </h2>
+                    <p style="font-size: 1.1rem; color: #555; margin-bottom: 10px;">
+                        High intensity. Low impact. The best Spin Class in Santacruz East.
+                    </p>
+                    <div style="font-weight: 700; font-style: italic; font-size: 0.95rem; color: #333;">
+                        <i class="fas fa-star" style="color: #ffd700;"></i> 4.9/800+ Google Reviews | Opposite Infinity
+                        Mall, Santacruz East
+                    </div>
+                </div>
+
+                <!-- Form Block -->
+                <div
+                    style="background: #f8f8f8; padding: 30px; border-radius: 4px; margin-bottom: 20px; border: 1px solid #eee;">
+                    <h3 class="section-title-italic"
+                        style="color: var(--color-primary); margin-bottom: 20px; font-size: 1.5rem;">TRY A SPIN CLASS
+                        TODAY</h3>
+                    <form>
+                        <input type="text" placeholder="Name*" class="form-input"
+                            style="background: #fff; margin-bottom: 15px; border: 1px solid #ccc; padding: 10px; width: 100%;"
+                            required>
+                        <input type="tel" placeholder="Mobile*" class="form-input"
+                            style="background: #fff; margin-bottom: 15px; border: 1px solid #ccc; padding: 10px; width: 100%;"
+                            required>
+                        <input type="email" placeholder="Email (Optional)" class="form-input"
+                            style="background: #fff; margin-bottom: 15px; border: 1px solid #ccc; padding: 10px; width: 100%;">
+
+                        <div class="form-check"
+                            style="margin-bottom: 20px; display: flex; align-items: start; gap: 10px;">
+                            <input type="checkbox" id="interest" required style="margin-top: 4px;">
+                            <label for="interest" style="font-size: 0.9rem; color: #666; line-height: 1.4;">I am
+                                interested in a Free Spin Class at Solitaire Fitness Andheri W, Mumbai. Please call me.</label>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div style="text-align: center;">
+                            <button type="submit" class="btn btn-orange-solid"
+                                style="border: none; padding: 12px 30px; font-size: 1.1rem; border-radius: 4px; background: #ff3600; color: white; cursor: pointer; display: inline-block;">BOOK
+                                MY FREE SPIN CLASS</button>
+                        </div>
+
+                        <div style="font-size: 0.85rem; color: #555; margin-top: 15px;">
+                            <div style="margin-bottom: 5px;"><i class="fas fa-check" style="margin-right: 5px;"></i>
+                                Instant confirmation</div>
+                            <div><i class="fas fa-check" style="margin-right: 5px;"></i> No spam, ever</div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- External Buttons (Outside Form Box) -->
+                <div
+                    style="display: flex; flex-direction: column; gap: 20px; margin-bottom: 50px; align-items: center; padding-left: 0;">
+
+                    <!-- WhatsApp Button -->
+                    <button type="button" class="btn" onclick="window.open('https://wa.me/919137560864', '_blank')"
+                        style="
+                        background: #25d366; 
+                        color: white; 
+                        border: none; 
+                        padding: 15px 40px; 
+                        font-size: 1.5rem; 
+                        width: 100%; 
+                        max-width: 500px; 
+                        font-weight: 800; 
+                        cursor: pointer; 
+                        display: flex; 
+                        align-items: center; 
+                        justify-content: center; 
+                        gap: 15px; 
+                        font-family: 'Oswald', sans-serif; 
+                        font-style: italic; 
+                        text-transform: uppercase; 
+                        clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+                        transition: transform 0.2s;
+                    ">
+                        <i class="fab fa-whatsapp" style="font-size: 1.8rem;"></i> BOOK VIA WHATSAPP
+                    </button>
+
+                    <!-- Schedule Button -->
+                    <button type="button" id="btn-view-schedule-spin" class="btn" style="
+                        background: #ff3600; 
+                        color: white; 
+                        border: none; 
+                        padding: 15px 40px; 
+                        font-size: 1.5rem; 
+                        width: 100%; 
+                        max-width: 500px; 
+                        font-weight: 800; 
+                        cursor: pointer; 
+                        display: flex; 
+                        align-items: center; 
+                        justify-content: center; 
+                        gap: 15px; 
+                        font-family: 'Oswald', sans-serif; 
+                        font-style: italic; 
+                        text-transform: uppercase; 
+                        clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+                        transition: transform 0.2s;
+                    ">
+                        VIEW CLASS SCHEDULE
+                    </button>
+                </div>
+
+                <!-- Why Choose -->
+                <div style="margin-bottom: 50px;">
+                    <h2 class="section-title-italic" style="color: #000; margin-bottom: 30px;">WHY CHOOSE SPIN AT SOLITAIRE
+                        GYM</h2>
+                    <ul class="why-list">
+                        <li>⏱️ <strong>45-minute endurance rides</strong></li>
+                        <li>🔥 <strong>Massive calorie burn</strong> (up to 600+)</li>
+                        <li>💪 <strong>Tones legs and core</strong> effectively</li>
+                        <li>🏆 <strong>High-energy music & instructors</strong></li>
+                        <li>🧘 <strong>Low impact</strong> on joints</li>
+                    </ul>
+                </div>
+
+                <!-- FAQs -->
+                <div style="margin-bottom: 30px;">
+                    <h2 class="section-title-italic" style="color: #000; margin-bottom: 30px;">FAQS</h2>
+                    <div class="accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-header">What Is Spin Class? <span class="icon">+</span></button>
+                            <div class="accordion-content">
+                                <p>Spin class is a high-intensity indoor cycling workout that focuses on endurance,
+                                    strength, and high-energy intervals.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header">Do I need cycling shoes? <span
+                                    class="icon">+</span></button>
+                            <div class="accordion-content">
+                                <p>No, regular gym shoes work fine, but cycling shoes can provide a better grip.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header">Is it suitable for beginners? <span
+                                    class="icon">+</span></button>
+                            <div class="accordion-content">
+                                <p>Yes! You control the resistance on your bike, so you can go at your own pace.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN: Sidebar -->
+            <div class="sidebar">
+
+                <!-- Map -->
+                <div class="map-container"
+                    style="height: 250px; margin-bottom: 30px; border-radius: 4px; overflow: hidden; border: 1px solid #ddd;">
+                    <iframe width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+                        src="https://maps.google.com/maps?width=100%25&height=300&hl=en&q=The%20Solitaire%20Fitness%20International%2C%20Mhada%20Gala%20No.%206%2F41%2C%20Old%2C%20Opposite%20Lions%20Club%20Hospital%2C%20Anand%20Nagar%2C%20Santacruz%20East%2C%20Mumbai%2C%20Maharashtra%20400055&t=&z=15&ie=UTF8&iwloc=B&output=embed">
+                    </iframe>
+                </div>
+
+                <!-- Work It Ad -->
+                <div class="ad-card"
+                    style="position: relative; height: 500px; border-radius: 4px; overflow: hidden; background: #000;">
+                    <img src="assets/pt.png" alt="Work It"
+                        style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;">
+                    <div style="position: absolute; top: 15%; left: 10%; line-height: 0.9;">
+                        <span
+                            style="font-family: 'Oswald', sans-serif; font-style: italic; font-size: 3.5rem; color: rgba(255,255,255,0.3); display: block;">WORK
+                            IT</span>
+                        <span
+                            style="font-family: 'Oswald', sans-serif; font-style: italic; font-size: 3.5rem; color: rgba(255,255,255,0.3); display: block;">WORK
+                            IT</span>
+                        <span
+                            style="font-family: 'Oswald', sans-serif; font-style: italic; font-size: 3.5rem; color: rgba(255,255,255,0.3); display: block;">WORK
+                            IT</span>
+                        <span
+                            style="font-family: 'Oswald', sans-serif; font-style: italic; font-size: 3.5rem; color: #fff; display: block;">WORK
+                            IT</span>
+                    </div>
+
+                    <div
+                        style="position: absolute; bottom: 30px; left: 0; width: 100%; padding: 0 20px; text-align: center;">
+                        <div style="margin-bottom: 10px;">
+                            <span style="color: #fff; font-style: italic; font-weight: bold; font-size: 1.2rem;">SOLITAIRE
+                                GYM</span>
+                        </div>
+                        <h2
+                            style="color: var(--color-primary); font-style: italic; font-size: 2.5rem; margin-bottom: 5px;">
+                            FREE TRIAL</h2>
+                        <p style="color: #fff; font-size: 0.9rem; line-height: 1.4;">Call us on +91 91375 60864 to book
+                            your Free Day Pass at Solitaire Fitness.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Footer (Other Classes) -->
+    <section class="section section-dark" style="padding: 40px 0;">
+        <div class="container">
+            <h2 class="section-title-italic" style="color: #fff; margin-bottom: 30px;">EXPLORE OTHER CLASSES</h2>
+            <!-- Carousel with Arrows -->
+            <div class="carousel-container" style="position: relative;">
+
+                <!-- Left Arrow -->
+                <button class="arrow-btn left"
+                    style="position: absolute; top: 50%; left: -40px; transform: translateY(-50%); background: none; border: none; color: white; font-size: 2rem; cursor: pointer; z-index: 10;">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <!-- Carousel Viewport -->
+                <div class="classes-grid-visual"
+                    style="display: flex; gap: 20px; overflow-x: auto; scroll-behavior: smooth; scrollbar-width: none; padding-bottom: 20px;">
+
+                    <!-- Card 1: HIIT -->
+                    <div class="visual-class-card" onclick="window.location.href='hiit.html'"
+                        style="flex: 0 0 320px; height: 320px; position: relative; border-radius: 8px; overflow: hidden; cursor: pointer;">
+                        <img src="assets/crossfit.png" alt="HIIT"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;">
+                        <div class="card-overlay"
+                            style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                            <h3
+                                style="color: white; font-style: italic; font-size: 1.8rem; margin: 0; text-shadow: 2px 2px 4px #000;">
+                                HIIT</h3>
+                        </div>
+                        <div
+                            style="position: absolute; bottom: 20px; right: 20px; width: 40px; height: 40px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-arrow-right" style="color: black;"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Zumba -->
+                    <div class="visual-class-card" onclick="window.location.href='zumba.html'"
+                        style="flex: 0 0 320px; height: 320px; position: relative; border-radius: 8px; overflow: hidden; cursor: pointer;">
+                        <img src="assets/crossfit.png" alt="Zumba Fitness"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;">
+                        <div class="card-overlay"
+                            style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                            <h3
+                                style="color: white; font-style: italic; font-size: 1.8rem; margin: 0; text-shadow: 2px 2px 4px #000;">
+                                ZUMBA FITNESS</h3>
+                        </div>
+                        <div
+                            style="position: absolute; bottom: 20px; right: 20px; width: 40px; height: 40px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-arrow-right" style="color: black;"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Yoga -->
+                    <div class="visual-class-card" onclick="window.location.href='yoga.html'"
+                        style="flex: 0 0 320px; height: 320px; position: relative; border-radius: 8px; overflow: hidden; cursor: pointer;">
+                        <img src="assets/pt.png" alt="Yoga"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;">
+                        <div class="card-overlay"
+                            style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                            <h3
+                                style="color: white; font-style: italic; font-size: 1.8rem; margin: 0; text-shadow: 2px 2px 4px #000;">
+                                YOGA</h3>
+                        </div>
+                        <div
+                            style="position: absolute; bottom: 20px; right: 20px; width: 40px; height: 40px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-arrow-right" style="color: black;"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Tabata -->
+                    <div class="visual-class-card" onclick="window.location.href='tabata.html'"
+                        style="flex: 0 0 320px; height: 320px; position: relative; border-radius: 8px; overflow: hidden; cursor: pointer;">
+                        <img src="assets/hero.png" alt="Tabata"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;">
+                        <div class="card-overlay"
+                            style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                            <h3
+                                style="color: white; font-style: italic; font-size: 1.8rem; margin: 0; text-shadow: 2px 2px 4px #000;">
+                                TABATA</h3>
+                        </div>
+                        <div
+                            style="position: absolute; bottom: 20px; right: 20px; width: 40px; height: 40px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-arrow-right" style="color: black;"></i>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Arrow -->
+                <button class="arrow-btn right"
+                    style="position: absolute; top: 50%; right: -40px; transform: translateY(-50%); background: none; border: none; color: white; font-size: 2rem; cursor: pointer; z-index: 10;">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <!-- Left Column: Branding & Contact -->
+            <div class="footer-col" style="padding-right: 20px;">
+                <h3><i class="fas fa-running" style="color: #ff3600; margin-right: 10px;"></i><span>SOLITAIRE</span> FITNESS
+                </h3>
+                <p>504-505, Morya Estate Commercial PRM LTD, Oshiwara Link Road, Santacruz East, Mumbai Suburban,
+                    Maharashtra, 400053</p>
+                <p><strong>Phone:</strong> +91 91375 60864</p>
+                <p><strong>Email:</strong> info@solitairefitness.com</p>
+            </div>
+            <!-- Middle Column: Sitemap -->
+            <div class="footer-col">
+                <h4>SITEMAP</h4>
+                <ul>
+                    <li><a href="index.html#membership">Try Us</a></li>
+                    <li><a href="join.html">Join Us</a></li>
+                    <li><a href="index.html#personal-training">Personal Training</a></li>
+                    <li><a href="classes.html">Classes</a></li>
+                    <li><a href="index.html#location">Location</a></li>
+                    <li><a href="about.html">About Solitaire Fitness in Santacruz East</a></li>
+                </ul>
+            </div>
+            <!-- Right Column: Social -->
+            <div class="footer-col">
+                <h4>FOLLOW US</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Solitaire Fitness. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- MODALS -->
+    <!-- Free Trial / Contact Modal -->
+    <div id="modal-trial" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">START YOUR FREE TRIAL</h2>
+            <p>Fill out the form below to claim your 1-day free pass!</p>
+            <form class="modal-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="email" placeholder="Email Address" required>
+                <select>
+                    <option value="" disabled selected>Select Your Goal</option>
+                    <option value="weight-loss">Weight Loss</option>
+                    <option value="muscle-gain">Muscle Gain</option>
+                    <option value="general-fitness">General Fitness</option>
+                </select>
+                <button type="submit" class="btn btn-block">GET MY PASS</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Class Schedule Modal -->
+    <div id="modal-schedule" class="modal">
+        <div class="modal-content large-modal">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">CLASS SCHEDULE</h2>
+            <div class="schedule-table">
+                <div class="schedule-row schedule-header">
+                    <div>TIME</div>
+                    <div>MON</div>
+                    <div>TUE</div>
+                    <div>WED</div>
+                    <div>THU</div>
+                    <div>FRI</div>
+                    <div>SAT</div>
+                    <div>SUN</div>
+                </div>
+                <div class="schedule-row">
+                    <div>07:00 AM</div>
+                    <div>CrossFit</div>
+                    <div>HIIT</div>
+                    <div>Yoga</div>
+                    <div>Cardio</div>
+                    <div>CrossFit</div>
+                    <div>Yoga</div>
+                    <div>Rest</div>
+                </div>
+                <div class="schedule-row">
+                    <div>08:00 AM</div>
+                    <div>Spin</div>
+                    <div>Yoga</div>
+                    <div>Spin</div>
+                    <div>Yoga</div>
+                    <div>Spin</div>
+                    <div>HIIT</div>
+                    <div>Rest</div>
+                </div>
+                <div class="schedule-row">
+                    <div>06:00 PM</div>
+                    <div>Zumba</div>
+                    <div>Spin</div>
+                    <div>Zumba</div>
+                    <div>Spin</div>
+                    <div>Zumba</div>
+                    <div>Mixed</div>
+                    <div>Rest</div>
+                </div>
+                <div class="schedule-row">
+                    <div>07:00 PM</div>
+                    <div>Yoga</div>
+                    <div>Abs</div>
+                    <div>Combat</div>
+                    <div>Abs</div>
+                    <div>Yoga</div>
+                    <div>Dance</div>
+                    <div>Rest</div>
+                </div>
+                <div class="schedule-row">
+                    <div>08:00 PM</div>
+                    <div>MMA</div>
+                    <div>Lift</div>
+                    <div>MMA</div>
+                    <div>Lift</div>
+                    <div>MMA</div>
+                    <div>Open</div>
+                    <div>Rest</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Membership Modal -->
+    <div id="modal-membership" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">MEMBERSHIP PLANS</h2>
+            <div class="pricing-option">
+                <h3>3 MONTHS</h3>
+                <p class="price">₹ 9,999</p>
+                <p>No Joining Fee</p>
+            </div>
+            <div class="pricing-option highlight">
+                <h3>1 YEAR (BEST VALUE)</h3>
+                <p class="price">₹ 18,999</p>
+                <p>+ 2 Personal Training Sessions Free</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnSchedule = document.getElementById('btn-view-schedule-spin');
+            const modalSchedule = document.getElementById('modal-schedule');
+
+            if (btnSchedule && modalSchedule) {
+                btnSchedule.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    modalSchedule.classList.add('open');
+                    document.body.style.overflow = 'hidden';
+                });
+            }
+        });
+    </script>
+    <!-- Sticky Contact Buttons -->
+    <div class="sticky-contact-buttons">
+        <a href="tel:+919137560864" class="sticky-btn phone-btn">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <a href="https://wa.me/919137560864" target="_blank" class="sticky-btn whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Inline script for Accordion
+        const accordions = document.querySelectorAll('.accordion-header');
+        accordions.forEach(acc => {
+            acc.addEventListener('click', function () {
+                this.classList.toggle('active');
+                const content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

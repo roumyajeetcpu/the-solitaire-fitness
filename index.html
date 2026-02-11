@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Solitaire Fitness International | Best Gym in Santacruz East</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" style="text-decoration: none;">
+        <div class="logo"><span>SOLITAIRE</span> FITNESS</div>
+      </a>
+      <nav class="nav">
+        <a href="#" id="nav-try-us" class="nav-link">Try Us</a>
+        <a href="join.html" class="nav-link">Join Us</a>
+        <a href="#personal-training" class="nav-link">Personal Training</a>
+        <a href="#crossfit" class="nav-link">CrossFit</a>
+        <a href="classes.html" class="nav-link">Classes</a>
+        <a href="#location" class="nav-link">Location</a>
+        <a href="about.html" class="nav-link">About Us</a>
+      </nav>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-overlay">
+      <div class="container hero-content fade-in">
+        <h1>SOLITAIRE <span class="text-highlight">FITNESS</span></h1>
+        <p>SANTACRUZ'S PREMIUM FITNESS DESTINATION. TRAIN LIKE A DIAMOND.</p>
+        <button id="btn-hero-trial" class="btn btn-primary">START FREE TRIAL</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal Training -->
+  <section class="section section-light" id="personal-training">
+    <div class="container split-layout">
+      <div class="split-content fade-in-left">
+        <h2>CERTIFIED PERSONAL TRAINERS</h2>
+        <p>Achieve your fitness goals with our expert trainers. Whether you want to lose weight, build muscle, or
+          improve your overall health, our certified professionals are here to guide you every step of the way.</p>
+        <ul class="feature-list">
+          <li>Customized Workout Plans</li>
+          <li>Nutritional Guidance</li>
+          <li>Constant Motivation</li>
+        </ul>
+        <button id="btn-pt-session" class="btn">BOOK A FREE SESSION</button>
+      </div>
+      <div class="split-image fade-in-right">
+        <img src="assets/pt.png" alt="Personal Training">
+      </div>
+    </div>
+  </section>
+
+  <!-- CrossFit -->
+  <section class="section section-dark" id="crossfit">
+    <div class="container split-layout reverse">
+      <div class="split-content fade-in-right">
+        <h2>1700 SQ.FT OPEN AIR CROSSFIT ZONE</h2>
+        <p>Take your training outdoors in our massive open-air CrossFit zone. Equipped with the latest functional
+          training gear, it's the perfect place to push your limits.</p>
+        <button id="btn-crossfit-explore" class="btn">EXPLORE CROSSFIT</button>
+      </div>
+      <div class="split-image fade-in-left">
+        <img src="assets/crossfit.png" alt="CrossFit Zone">
+      </div>
+    </div>
+  </section>
+
+  <!-- Classes -->
+  <section class="section section-dark classes-section" id="classes">
+    <div class="container">
+      <div class="section-header-group">
+        <h2 class="center-text section-title-italic">EXPERIENCE SOLITAIRE FITNESS</h2>
+        <p class="center-text section-subtitle">Experience The Best Group Exercise Classes In Mumbai</p>
+      </div>
+
+      <div class="classes-carousel-container">
+        <!-- Decoration Arrows -->
+        <button class="arrow-btn left"><i class="fas fa-arrow-left"></i></button>
+
+        <div class="classes-grid-visual">
+          <!-- Card 1 -->
+          <!-- Card 1 -->
+          <a href="hiit.html" class="visual-class-card">
+            <img src="assets/crossfit.png" alt="HIIT">
+            <div class="card-overlay">
+              <h3>HIIT</h3>
+            </div>
+          </a>
+          <!-- Card 2 -->
+          <a href="tabata.html" class="visual-class-card">
+            <img src="assets/pt.png" alt="TABATA">
+            <div class="card-overlay">
+              <h3>TABATA</h3>
+            </div>
+          </a>
+          <!-- Card 3 -->
+          <a href="spin.html" class="visual-class-card">
+            <img src="assets/spin_class.png" alt="SPIN CLASS">
+            <div class="card-overlay">
+              <h3>SPIN CLASS</h3>
+            </div>
+          </a>
+          <!-- Card 4 (Duplicate for scroll) -->
+          <a href="yoga.html" class="visual-class-card">
+            <img src="assets/yoga_class.png" alt="YOGA">
+            <div class="card-overlay">
+              <h3>YOGA</h3>
+            </div>
+          </a>
+          <!-- Card 5 (Duplicate for scroll) -->
+          <a href="zumba.html" class="visual-class-card">
+            <img src="assets/zumba_class.png" alt="ZUMBA">
+            <div class="card-overlay">
+              <h3>ZUMBA</h3>
+            </div>
+          </a>
+        </div>
+
+        <button class="arrow-btn right"><i class="fas fa-arrow-right"></i></button>
+      </div>
+
+      <!-- Pagination Dots visual -->
+      <div class="carousel-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <div class="classes-actions">
+        <button id="btn-view-schedule" class="btn btn-block btn-orange-solid">VIEW CLASS SCHEDULE</button>
+        <button id="btn-try-free-class" class="btn btn-block btn-orange-gradient">TRY A FREE CLASS</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Stories -->
+  <section class="section section-dark testimonials-section">
+    <div class="container">
+      <h2 class="center-text">SUCCESS STORIES</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="testimonial-text">"Best gym in Santacruz East! The equipment is brand new and the trainers are very
+            supportive. Highly recommended."</p>
+          <div class="testimonial-author">
+            <h4>Rohan D.</h4>
+            <span>Member since 2022</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="testimonial-text">"The personal trainers here are incredible. My trainer customized a plan that
+            helped me lose 10kg in just 3 months. Highly recommended for anyone serious about fitness."</p>
+          <div class="testimonial-author">
+            <h4>Priya Sharma</h4>
+            <span>Personal Training Client</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="testimonial-text">"I joined for the CrossFit zone, and it exceeded my expectations. It's spacious,
+            well-equipped, and the community vibe is amazing. It creates the perfect environment to push your limits."
+          </p>
+          <div class="testimonial-author">
+            <h4>Amit Dubey</h4>
+            <span>CrossFit Athlete</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership Info -->
+  <section class="section section-light membership-section" id="membership">
+    <div class="container">
+      <div class="membership-banner fade-in">
+        <div class="membership-content">
+          <h2>START YOUR FITNESS JOURNEY</h2>
+          <p>Join Santacruz's most premium fitness destination today. Experience world-class facilities and expert
+            guidance.</p>
+          <button id="btn-view-membership" class="btn btn-outline-dark">VIEW MEMBERSHIP PLANS</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location Map -->
+  <section class="section section-dark" id="location">
+    <div class="container">
+      <h2 class="center-text">VISIT US</h2>
+      <div class="map-container">
+        <iframe width="100%" height="450" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+          src="https://maps.google.com/maps?width=100%25&height=450&hl=en&q=The%20Solitaire%20Fitness%20International%2C%20Mhada%20Gala%20No.%206%2F41%2C%20Old%2C%20Opposite%20Lions%20Club%20Hospital%2C%20Anand%20Nagar%2C%20Santacruz%20East%2C%20Mumbai%2C%20Maharashtra%20400055&t=&z=15&ie=UTF8&iwloc=B&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-content">
+
+      <!-- Left Column: Branding & Contact -->
+      <div class="footer-col" style="padding-right: 20px;">
+        <h3><i class="fas fa-dumbbell" style="color: #ff3600; margin-right: 10px;"></i><span>SOLITAIRE</span> FITNESS
+        </h3>
+        <p>Mhada Gala No. 6/41, Old, Opp Lions Club Hospital, Anand Nagar, Santacruz East, Mumbai - 400055</p>
+        <p><strong>Phone:</strong> +91 91375 60864</p>
+        <p><strong>Email:</strong> info@solitairefitness.com</p>
+      </div>
+
+      <!-- Middle Column: Sitemap -->
+      <div class="footer-col">
+        <h4>SITEMAP</h4>
+        <ul>
+          <li><a href="#membership">Try Us</a></li>
+          <li><a href="join.html">Join Us</a></li>
+          <li><a href="#personal-training">Personal Training</a></li>
+          <li><a href="classes.html">Classes</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="about.html">About Solitaire Fitness Santacruz</a></li>
+        </ul>
+      </div>
+
+      <!-- Right Column: Social -->
+      <div class="footer-col">
+        <h4>FOLLOW US</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/thesolitairefitness.official"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 The Solitaire Fitness International. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- MODALS -->
+
+  <!-- Free Trial / Contact Modal -->
+  <div id="modal-trial" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 class="modal-title">START YOUR FREE TRIAL</h2>
+      <p>Fill out the form below to claim your 1-day free pass!</p>
+      <form class="modal-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <input type="email" placeholder="Email Address" required>
+        <select>
+          <option value="" disabled selected>Select Your Goal</option>
+          <option value="weight-loss">Weight Loss</option>
+          <option value="muscle-gain">Muscle Gain</option>
+          <option value="general-fitness">General Fitness</option>
+        </select>
+        <button type="submit" class="btn btn-block">GET MY PASS</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Class Schedule Modal -->
+  <div id="modal-schedule" class="modal">
+    <div class="modal-content large-modal">
+      <span class="close-modal">&times;</span>
+      <h2 class="modal-title">CLASS SCHEDULE</h2>
+      <div class="schedule-table">
+        <div class="schedule-row schedule-header">
+          <div>TIME</div>
+          <div>MON</div>
+          <div>TUE</div>
+          <div>WED</div>
+          <div>THU</div>
+          <div>FRI</div>
+          <div>SAT</div>
+          <div>SUN</div>
+        </div>
+        <div class="schedule-row">
+          <div>07:00 AM</div>
+          <div>CrossFit</div>
+          <div>HIIT</div>
+          <div>Yoga</div>
+          <div>Cardio</div>
+          <div>CrossFit</div>
+          <div>Yoga</div>
+          <div>Rest</div>
+        </div>
+        <div class="schedule-row">
+          <div>08:00 AM</div>
+          <div>Spin</div>
+          <div>Yoga</div>
+          <div>Spin</div>
+          <div>Yoga</div>
+          <div>Spin</div>
+          <div>HIIT</div>
+          <div>Rest</div>
+        </div>
+        <div class="schedule-row">
+          <div>06:00 PM</div>
+          <div>Zumba</div>
+          <div>Spin</div>
+          <div>Zumba</div>
+          <div>Spin</div>
+          <div>Zumba</div>
+          <div>Mixed</div>
+          <div>Rest</div>
+        </div>
+        <div class="schedule-row">
+          <div>07:00 PM</div>
+          <div>Yoga</div>
+          <div>Abs</div>
+          <div>Combat</div>
+          <div>Abs</div>
+          <div>Yoga</div>
+          <div>Dance</div>
+          <div>Rest</div>
+        </div>
+        <div class="schedule-row">
+          <div>08:00 PM</div>
+          <div>MMA</div>
+          <div>Lift</div>
+          <div>MMA</div>
+          <div>Lift</div>
+          <div>MMA</div>
+          <div>Open</div>
+          <div>Rest</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Membership Modal -->
+  <div id="modal-membership" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 class="modal-title">MEMBERSHIP PLANS</h2>
+      <div class="pricing-option">
+        <h3>3 MONTHS</h3>
+        <p class="price">₹ 9,999</p>
+        <p>No Joining Fee</p>
+      </div>
+      <div class="pricing-option highlight">
+        <h3>1 YEAR (BEST VALUE)</h3>
+        <p class="price">₹ 18,999</p>
+        <p>+ 2 Personal Training Sessions Free</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Contact Buttons -->
+  <div class="sticky-contact-buttons">
+    <a href="tel:+919137560864" class="sticky-btn phone-btn">
+      <i class="fas fa-phone-alt"></i>
+    </a>
+    <a href="https://wa.me/919137560864" target="_blank" class="sticky-btn whatsapp-btn">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
